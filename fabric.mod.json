@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "transcendence",
+  "version": "${version}",
+  "name": "Transcendence Enchant",
+  "description": "Over-enchanting and Transcendence system for Minecraft 26.2",
+  "authors": ["User"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.transcendence.TranscendenceMod"
+    ],
+    "client": [
+      "com.example.transcendence.client.TranscendenceClient"
+    ]
+  },
+  "mixins": [
+    "transcendence.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

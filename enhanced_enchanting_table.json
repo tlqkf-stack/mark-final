@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ENE",
+    "CTS",
+    "EGE"
+  ],
+  "key": {
+    "E": "minecraft:enchanting_table",
+    "N": "minecraft:netherite_block",
+    "C": "minecraft:end_crystal",
+    "T": "transcendence:enhancement_template",
+    "S": "minecraft:nether_star",
+    "G": "transcendence:enhancement_shard"
+  },
+  "result": {
+    "id": "transcendence:enhanced_enchanting_table",
+    "count": 1
+  }
+}
